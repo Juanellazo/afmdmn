@@ -1,0 +1,22 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+# Archivos internos / del sistema
+BITACORA.md
+.directory
+.stfolder/
+# Compañeros de la carpeta scripts/Diagrama AFM (no van al repo)
+/Diagrama AFM.py
+/1-s2.0-S0024493720305557-main.pdf
+/geokniga-boundarylineswithinpetrologicdiagramswhichuseoxidesofmajorandminorelementsr.pdf
+/irvine1971.pdf
+/Using Geochemical Data 2021.pdf
+/figura_AFM.png
+/figura_AFM.webp
+/vista_previa_gui.png
+/vista_previa_mejoras.png
